@@ -34,7 +34,7 @@ ShowPreNextPageButton|bool|false|
 ShowPagerStatus|bool|false|
 ShowDataCount|bool|true|
 ShowGotoPanel|bool|true|
-ParamNameFormat|bool|normal(normal,lower,upper)|
+ParamNameFormat|string|normal(normal,lower,upper)|
 DataCountTextFormat|string|共{0}条数据|
 PagerStatusTextFormat|string|当前：{0}/{1}|
 CurrentPageInCenter|bool|true|
